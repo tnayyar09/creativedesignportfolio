@@ -40,11 +40,13 @@ const CATEGORIES = [
         name: "Video & Motion",
         icon: "🎬",
         subcategories: [
-            { id: "video-editing", name: "Video Editing Samples", page: "pages/video-ads.html" }
-        //    { id: "motion-graphics", name: "Motion Graphics", page: "pages/motion-graphics.html" },
-          // { id: "reels", name: "Reels", page: "pages/reels.html" },
-          // { id: "animations", name: "Animations", page: "pages/animations.html" }
-       ]
+            { id: "video-cafe", name: "Cafe & Restaurant Editing", page: "pages/video-ads.html?type=video-cafe" },
+            { id: "video-realestate", name: "Real Estate Editing", page: "pages/video-ads.html?type=video-realestate" },
+            { id: "video-car", name: "Car Reels Editing", page: "pages/video-ads.html?type=video-car" },
+            { id: "video-travel", name: "Travel Reel Editing", page: "pages/video-ads.html?type=video-travel" },
+            { id: "video-clothing", name: "Clothing Reel Editing", page: "pages/video-ads.html?type=video-clothing" },
+            { id: "video-editing", name: "All Video Samples", page: "pages/video-ads.html" }
+        ]
     }
 ];
 
@@ -581,6 +583,32 @@ const CREATIVE_IMAGES = {
 { url: "https://lh3.googleusercontent.com/d/1QNmBOyVOq-9qC8m56egw4zud71SSTKiO", type: "image" }
     ]
 };
+
+// ============================================
+// VIDEO CATEGORIES
+// Har reel ki line neeche "video-editing" list se COPY karke sahi category mein paste karein.
+// (Line ke end mein comma zaroor rakhein.) "All Video Samples" mein saari reels dikhti rahengi,
+// isliye naya reel add karein to use dono jagah daalein.
+// ============================================
+CREATIVE_IMAGES["video-cafe"] = [
+    // Cafe & Restaurant Editing ki reels yahan paste karein
+];
+
+CREATIVE_IMAGES["video-realestate"] = [
+    // Real Estate Editing ki reels yahan paste karein
+];
+
+CREATIVE_IMAGES["video-car"] = [
+    // Car Reels Editing ki reels yahan paste karein
+];
+
+CREATIVE_IMAGES["video-travel"] = [
+    // Travel Reel Editing ki reels yahan paste karein
+];
+
+CREATIVE_IMAGES["video-clothing"] = [
+    // Clothing Reel Editing ki reels yahan paste karein
+];
 
 // Alias: video page ka data-category "video-ads" ho ya "video-editing", dono chalenge
 CREATIVE_IMAGES["video-ads"] = CREATIVE_IMAGES["video-editing"];
