@@ -45,7 +45,7 @@ const CATEGORIES = [
             { id: "video-car", name: "Car Reels Editing", page: "pages/video-ads.html?type=video-car" },
             { id: "video-travel", name: "Travel Reel Editing", page: "pages/video-ads.html?type=video-travel" },
             { id: "video-clothing", name: "Clothing Reel Editing", page: "pages/video-ads.html?type=video-clothing" },
-            { id: "video-editing", name: "All Video Samples", page: "pages/video-ads.html" }
+          //  { id: "video-editing", name: "All Video Samples", page: "pages/video-ads.html" }
         ]
     }
 ];
