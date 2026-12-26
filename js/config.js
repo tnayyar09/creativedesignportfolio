@@ -573,6 +573,8 @@ CREATIVE_IMAGES["video-cafe"] = [
 CREATIVE_IMAGES["video-realestate"] = [
 		{ type: "reel", url: "https://www.instagram.com/p/DhaTv8_O5fl/", thumbDriveId: "1r1hMWN-Ta16vR0n8IZe36tzgjn9FmpOr" },
 		{ type: "reel", url: "https://www.instagram.com/p/DhahMi-Oq1G/", thumbDriveId: "1uY3xlwdLsO9204XXuuJrNKaQkmoSmVrE" },
+		{ type: "reel", url: "https://www.instagram.com/p/Dhah7tquzKI/", thumbDriveId: "1lQi6tllDWL0z94tLT0TQhJb5oKUw3v0a" },
+		{ type: "reel", url: "https://www.instagram.com/p/DhaiU5mOc3w/", thumbDriveId: "1tuCp6Safr85WMyi6YgEw_BTr3LL6gpsW" },
 	{ type: "reel", url: "https://www.instagram.com/p/DhaXKy4OtAp/", thumbDriveId: "1yhF4SEzzB_oBZ7v7o7bZHZl5iN8CyQaH" },
 	 { type: "reel", url: "https://www.instagram.com/p/DhaUuNsumVt/", thumbDriveId: "1Tq2QW5cUcbqNQuL9OOiH567U2qP5Jpz-" },
 	 { type: "reel", url: "https://www.instagram.com/p/DhacI8oOWiq/", thumbDriveId: "1_R3rDrV4xNT9Xg6vcSyy2a-aVHQnzbMu" },
