@@ -575,6 +575,7 @@ CREATIVE_IMAGES["video-realestate"] = [
 	{ type: "reel", url: "https://www.instagram.com/p/DhaXKy4OtAp/", thumbDriveId: "1yhF4SEzzB_oBZ7v7o7bZHZl5iN8CyQaH" },
 	 { type: "reel", url: "https://www.instagram.com/p/DhaUuNsumVt/", thumbDriveId: "1Tq2QW5cUcbqNQuL9OOiH567U2qP5Jpz-" },
 	 { type: "reel", url: "https://www.instagram.com/p/DhacI8oOWiq/", thumbDriveId: "1_R3rDrV4xNT9Xg6vcSyy2a-aVHQnzbMu" },
+	 { type: "reel", url: "https://www.instagram.com/p/DhagpKUuCyk/", thumbDriveId: "10xKqlw7Zl-ltWVLVTcYZdXC94zI_akqS" },
     { type: "reel", url: "https://www.instagram.com/p/DgKYwJuu_8E/", thumbDriveId: "1ThTcQFI3VGNYQUutUaEcZiHHrtfm0D-g" },
 		{ type: "reel", url: "https://www.instagram.com/p/DgKZBvwuCYG/", thumbDriveId: "1GLxyfM1f6n_tyw6ICPgxHLWqP-Rzunki" },
 		{ type: "reel", url: "https://www.instagram.com/p/DgKZSl6OWG2/", thumbDriveId: "1p2QnsZg9TtAS-uiOkuDfJc8z1k99whZy" },
