@@ -306,38 +306,6 @@ const CREATIVE_IMAGES = {
     ],
 
 		  "video-editing": [
-		{ type: "reel", url: "https://www.instagram.com/p/DgR8oS6uksR/", thumbDriveId: "1fvXWYpmUExX6r0sPj45Fuhfi3m89XczO" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgR6m6zu9Ni/", thumbDriveId: "1ziOdpyQ9uC3LyFQEXatECh64L-QvSyrA" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgR6xS5OpyQ/", thumbDriveId: "1LOwN1bewG0PJqIYHmVBHYs0uaE3YXO8V" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgR68xDua2Z/", thumbDriveId: "18cKvmtG6GqyNql6nDrKhYiyf4FSM9Pax" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgO8AanO4sq/", thumbDriveId: "1nrzLVLcfbR1qJG_efmifd6G_4BSKmUJg" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgPFN6hO_NH/", thumbDriveId: "197Y2THvJr7CBqNZ9xMvHIF5gUul-aWrQ" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgPCL2XORyI/", thumbDriveId: "1gx6B0PiTlbbqa_1_yENdpKBGFlMGHI-l" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgPFpnfu-L-/", thumbDriveId: "1Xg53dTUUtq2FgmtKkDPkBAKr5fydRDRl" },
-        { type: "reel", url: "https://www.instagram.com/p/DgKUjAXOkuy/", thumbDriveId: "1Oiewq6v2uhG7AW-ZI6dGQUE4ti46XgKM" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKU0zROzDn/", thumbDriveId: "1bCdAXyXdmmnsa0zkIQ9YehQ12W52Klny" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKVFmnuOdF/", thumbDriveId: "1IgsRAR4VpLGv7OjDeJHwmhTNntahGpwZ" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKVT82OTr8/", thumbDriveId: "1sJycBaxoMCy3iAKwOIEXDEj3yRui48LN" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKViYaOVxV/", thumbDriveId: "1hODboi_auVzZ43azPBOWu9uuTE4Es4cM" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKVyj0OP4h/", thumbDriveId: "1Y2TKpzehNnHBfDvJCgXHMNmrI8oVLupX" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKWD05OIBH/", thumbDriveId: "1iVuACUgMBIftCokfdlhEMlbPDoMVGGh5" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKWPu8Ot2z/", thumbDriveId: "13r1Ra8JXLskqwp1aEWjCD3rRAEgssg29" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKWjjlOfrV/", thumbDriveId: "1sjSAqpk4pH6F1NrzIZhRV96ZcXHppz_2" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKW17kuY39/", thumbDriveId: "1Dz15wWuOFOwR3AqKeV4y-NwZyvOJbxSi" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKXKI4uRV4/", thumbDriveId: "1vpSqPSv9Z88WeSBGFG5rwNLNsQBSe-Hu" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKXrrvOObQ/", thumbDriveId: "1plArfMWRukgf-w5m45v9k-MgvPNsWuYe" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKX9eXuicF/", thumbDriveId: "1umd-BNB-t1P_U-QKnjc81-dVVRGa9n5F" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKYKxYuzgJ/", thumbDriveId: "1EKeisrCnCRlOmGncOR4IPhELlOF31v-d" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKYZF3OyBx/", thumbDriveId: "1EATJYaEKd06_w8ww-cXZmatP9Xe6cWiD" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKYwJuu_8E/", thumbDriveId: "1ThTcQFI3VGNYQUutUaEcZiHHrtfm0D-g" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKZBvwuCYG/", thumbDriveId: "1GLxyfM1f6n_tyw6ICPgxHLWqP-Rzunki" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKZSl6OWG2/", thumbDriveId: "1p2QnsZg9TtAS-uiOkuDfJc8z1k99whZy" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKZi9luDqU/", thumbDriveId: "1l_eoW5_aAg6jekycjbGagyzcHkxRedoK" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKZyJauKda/", thumbDriveId: "15MJUawdXVjxtYelCfDvM4uzrYOpfCGeL" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgKaF6AujAU/", thumbDriveId: "1znpDR2o9-TaNbhuBtHo99OjMVDsW6Xw4" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgMkE6DOkYF/", thumbDriveId: "1QDQrRAmLF1W_AonQg-2uY8lTnSpFrg0W" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgMnpH4OtP9/", thumbDriveId: "1P0ZUek-jmNRRovmwwb6p-Gj-ynzwp5tk" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgMn83TO5S8/", thumbDriveId: "1SOzqDEneLMO26MVrk4Q3ulOV303uh8zP" }
     ],
 
 	
@@ -586,29 +554,58 @@ const CREATIVE_IMAGES = {
 
 // ============================================
 // VIDEO CATEGORIES
-// Har reel ki line neeche "video-editing" list se COPY karke sahi category mein paste karein.
-// (Line ke end mein comma zaroor rakhein.) "All Video Samples" mein saari reels dikhti rahengi,
-// isliye naya reel add karein to use dono jagah daalein.
+// Naya reel sirf uski category mein daalein.
 // ============================================
 CREATIVE_IMAGES["video-cafe"] = [
-    // Cafe & Restaurant Editing ki reels yahan paste karein
+       { type: "reel", url: "https://www.instagram.com/p/DgKXKI4uRV4/", thumbDriveId: "1vpSqPSv9Z88WeSBGFG5rwNLNsQBSe-Hu" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKXrrvOObQ/", thumbDriveId: "1plArfMWRukgf-w5m45v9k-MgvPNsWuYe" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgPCL2XORyI/", thumbDriveId: "1gx6B0PiTlbbqa_1_yENdpKBGFlMGHI-l" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgPFpnfu-L-/", thumbDriveId: "1Xg53dTUUtq2FgmtKkDPkBAKr5fydRDRl" },
+        { type: "reel", url: "https://www.instagram.com/p/DgKUjAXOkuy/", thumbDriveId: "1Oiewq6v2uhG7AW-ZI6dGQUE4ti46XgKM" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKU0zROzDn/", thumbDriveId: "1bCdAXyXdmmnsa0zkIQ9YehQ12W52Klny" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKVFmnuOdF/", thumbDriveId: "1IgsRAR4VpLGv7OjDeJHwmhTNntahGpwZ" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKVT82OTr8/", thumbDriveId: "1sJycBaxoMCy3iAKwOIEXDEj3yRui48LN" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgR6m6zu9Ni/", thumbDriveId: "1ziOdpyQ9uC3LyFQEXatECh64L-QvSyrA" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgR6xS5OpyQ/", thumbDriveId: "1LOwN1bewG0PJqIYHmVBHYs0uaE3YXO8V" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgR68xDua2Z/", thumbDriveId: "18cKvmtG6GqyNql6nDrKhYiyf4FSM9Pax" }
 ];
 
 CREATIVE_IMAGES["video-realestate"] = [
-    // Real Estate Editing ki reels yahan paste karein
+    { type: "reel", url: "https://www.instagram.com/p/DgKYwJuu_8E/", thumbDriveId: "1ThTcQFI3VGNYQUutUaEcZiHHrtfm0D-g" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKZBvwuCYG/", thumbDriveId: "1GLxyfM1f6n_tyw6ICPgxHLWqP-Rzunki" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKZSl6OWG2/", thumbDriveId: "1p2QnsZg9TtAS-uiOkuDfJc8z1k99whZy" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKZi9luDqU/", thumbDriveId: "1l_eoW5_aAg6jekycjbGagyzcHkxRedoK" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKZyJauKda/", thumbDriveId: "15MJUawdXVjxtYelCfDvM4uzrYOpfCGeL" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKaF6AujAU/", thumbDriveId: "1znpDR2o9-TaNbhuBtHo99OjMVDsW6Xw4" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgMkE6DOkYF/", thumbDriveId: "1QDQrRAmLF1W_AonQg-2uY8lTnSpFrg0W" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgMnpH4OtP9/", thumbDriveId: "1P0ZUek-jmNRRovmwwb6p-Gj-ynzwp5tk" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgMn83TO5S8/", thumbDriveId: "1SOzqDEneLMO26MVrk4Q3ulOV303uh8zP" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgO8AanO4sq/", thumbDriveId: "1nrzLVLcfbR1qJG_efmifd6G_4BSKmUJg" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgR8oS6uksR/", thumbDriveId: "1fvXWYpmUExX6r0sPj45Fuhfi3m89XczO" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgPFN6hO_NH/", thumbDriveId: "197Y2THvJr7CBqNZ9xMvHIF5gUul-aWrQ" }
 ];
 
 CREATIVE_IMAGES["video-car"] = [
-    // Car Reels Editing ki reels yahan paste karein
+    	{ type: "reel", url: "https://www.instagram.com/p/DgKViYaOVxV/", thumbDriveId: "1hODboi_auVzZ43azPBOWu9uuTE4Es4cM" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKVyj0OP4h/", thumbDriveId: "1Y2TKpzehNnHBfDvJCgXHMNmrI8oVLupX" }
 ];
 
 CREATIVE_IMAGES["video-travel"] = [
-    // Travel Reel Editing ki reels yahan paste karein
+   	{ type: "reel", url: "https://www.instagram.com/p/DgKX9eXuicF/", thumbDriveId: "1umd-BNB-t1P_U-QKnjc81-dVVRGa9n5F" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKYKxYuzgJ/", thumbDriveId: "1EKeisrCnCRlOmGncOR4IPhELlOF31v-d" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKYZF3OyBx/", thumbDriveId: "1EATJYaEKd06_w8ww-cXZmatP9Xe6cWiD" }
 ];
 
 CREATIVE_IMAGES["video-clothing"] = [
-    // Clothing Reel Editing ki reels yahan paste karein
+  		{ type: "reel", url: "https://www.instagram.com/p/DgKWD05OIBH/", thumbDriveId: "1iVuACUgMBIftCokfdlhEMlbPDoMVGGh5" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKWPu8Ot2z/", thumbDriveId: "13r1Ra8JXLskqwp1aEWjCD3rRAEgssg29" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKWjjlOfrV/", thumbDriveId: "1sjSAqpk4pH6F1NrzIZhRV96ZcXHppz_2" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgKW17kuY39/", thumbDriveId: "1Dz15wWuOFOwR3AqKeV4y-NwZyvOJbxSi" }
 ];
+
+// Saari categories ko jodkar "video-editing" list apne aap banti hai
+CREATIVE_IMAGES["video-editing"] = ["cafe", "realestate", "car", "travel", "clothing"]
+    .flatMap(name => CREATIVE_IMAGES["video-" + name]);
 
 // Alias: video page ka data-category "video-ads" ho ya "video-editing", dono chalenge
 CREATIVE_IMAGES["video-ads"] = CREATIVE_IMAGES["video-editing"];
