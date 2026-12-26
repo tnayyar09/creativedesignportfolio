@@ -579,10 +579,10 @@ CREATIVE_IMAGES["video-realestate"] = [
 		{ type: "reel", url: "https://www.instagram.com/p/DgKaF6AujAU/", thumbDriveId: "1znpDR2o9-TaNbhuBtHo99OjMVDsW6Xw4" },
 		{ type: "reel", url: "https://www.instagram.com/p/DgMkE6DOkYF/", thumbDriveId: "1QDQrRAmLF1W_AonQg-2uY8lTnSpFrg0W" },
 		{ type: "reel", url: "https://www.instagram.com/p/DgMnpH4OtP9/", thumbDriveId: "1P0ZUek-jmNRRovmwwb6p-Gj-ynzwp5tk" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgMn83TO5S8/", thumbDriveId: "1SOzqDEneLMO26MVrk4Q3ulOV303uh8zP" },
 		{ type: "reel", url: "https://www.instagram.com/p/DgO8AanO4sq/", thumbDriveId: "1nrzLVLcfbR1qJG_efmifd6G_4BSKmUJg" },
 		{ type: "reel", url: "https://www.instagram.com/p/DgR8oS6uksR/", thumbDriveId: "1fvXWYpmUExX6r0sPj45Fuhfi3m89XczO" },
-		{ type: "reel", url: "https://www.instagram.com/p/DgPFN6hO_NH/", thumbDriveId: "197Y2THvJr7CBqNZ9xMvHIF5gUul-aWrQ" }
+		{ type: "reel", url: "https://www.instagram.com/p/DgPFN6hO_NH/", thumbDriveId: "197Y2THvJr7CBqNZ9xMvHIF5gUul-aWrQ" },
+		{ type: "reel", url: "https://www.instagram.com/p/DgMn83TO5S8/", thumbDriveId: "1SOzqDEneLMO26MVrk4Q3ulOV303uh8zP" }
 ];
 
 CREATIVE_IMAGES["video-car"] = [
