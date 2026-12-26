@@ -67,7 +67,7 @@ function initNavbar() {
         let dropdownItems = '';
         category.subcategories.forEach(sub => {
             dropdownItems += `
-                <a href="${pathPrefix}${sub.page}" class="dropdown-item ${isCurrentPage(sub.id) ? 'active' : ''}">
+                <a href="${pathPrefix}${sub.page}" class="dropdown-item ${isActiveSub(sub) ? 'active' : ''}">
                     ${sub.name}
                 </a>
             `;
@@ -145,6 +145,25 @@ function isCurrentPage(pageName) {
     return path.includes(pageName.toLowerCase());
 }
 
+// Dropdown item active hai ya nahi (file name + ?type= dono match hone chahiye)
+function isActiveSub(sub) {
+    const [file, query] = sub.page.split('?');
+    const name = file.split('/').pop().replace('.html', '').toLowerCase();
+    const path = window.location.pathname.toLowerCase().replace(/\.html$/, '');
+    const wanted = new URLSearchParams(query || '').get('type');
+    const current = new URLSearchParams(window.location.search).get('type');
+    return path.endsWith('/' + name) && wanted === current;
+}
+
+// URL ke ?type= ke hisaab se page ka title/heading badalta hai
+function setPageHeading(categoryId) {
+    const sub = CATEGORIES.flatMap(c => c.subcategories).find(s => s.id === categoryId);
+    if (!sub) return;
+    const heading = document.querySelector('h1');
+    if (heading) heading.textContent = sub.name;
+    document.title = sub.name + ' | ' + SITE_CONFIG.siteName;
+}
+
 // ============================================
 // GRID BUILDER
 // ============================================
@@ -152,7 +171,12 @@ function initGrid() {
     const gridContainer = document.getElementById('galleryGrid');
     if (!gridContainer) return;
 
-    const categoryId = gridContainer.getAttribute('data-category') || 'home';
+    let categoryId = gridContainer.getAttribute('data-category') || 'home';
+    const type = new URLSearchParams(window.location.search).get('type');
+    if (type && Object.prototype.hasOwnProperty.call(CREATIVE_IMAGES, type)) {
+        categoryId = type;
+        setPageHeading(type);
+    }
     const images = CREATIVE_IMAGES[categoryId] || [];
     gridContainer.classList.add('cat-' + categoryId);
     injectGridStyles();
